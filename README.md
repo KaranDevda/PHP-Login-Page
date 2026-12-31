@@ -1,8 +1,24 @@
+<p align="center">
+  <img src="docs/media/banner.webp" width="100%" alt="PHP Login Page banner: the front end of a login system">
+</p>
+
 # PHP Login Page
+
+<p>
+  <img src="https://img.shields.io/badge/PHP-pages-777bb4?style=flat-square&logo=php&logoColor=white" alt="PHP pages">
+  <img src="https://img.shields.io/badge/Bootstrap-5.3.3-7952b3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap 5.3.3">
+  <img src="https://img.shields.io/badge/Status-UI_only-b45309?style=flat-square" alt="Status UI only">
+</p>
 
 The front-end pages of a PHP login system: a login page, a sign-up form, a welcome page and a shared navigation bar (brand name "iSecure"), styled with Bootstrap 5.
 
 **Status: work in progress.** The server side is not written yet. No page connects to a database, stores a user, checks a password or starts a session, and `Signout.php` is empty. Treat this repo as UI scaffolding, not as a working or secure authentication system.
+
+## See it
+
+<img src="docs/media/signup.webp" width="100%" alt="The sign-up page in the browser, mirrored right to left">
+
+The sign-up page. It is mirrored because the pages load the right-to-left build of Bootstrap.
 
 ## Request flow
 
